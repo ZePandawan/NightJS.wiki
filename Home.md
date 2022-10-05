@@ -1,7 +1,7 @@
 # Partie JavaScript
 ## Utilitaire de tests unitaires : **MochaJS/Jest Framework** 
 ### Installation
-[Site Officiel MochaJS](https://mochajs.org)
+[Site Officiel MochaJS](https://mochajs.org) <br>
 `npm install --global mocha`<br>
 ### Utilisation
 #### Fichier Fonction
