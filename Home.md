@@ -12,7 +12,12 @@
 ya rien lol :)
 ```
 <br>
-Utilitaire des tests d'acceptation : **Cucumber** <br>
+## Utilitaire des tests d'acceptation : **Cucumber** <br>
+### Installation
+[Site Officiel Cucumber](https://cucumber.io/docs/) <br>
+npm install --save-dev @cucumber/cucumber
+### Utilisation
+
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
 Calculateur de score ABC : <br>
