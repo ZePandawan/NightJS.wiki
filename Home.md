@@ -4,10 +4,10 @@
 [Site Officiel MochaJS](https://mochajs.org) <br>
 `npm install --global mocha`<br>
 ### Utilisation
-1. Fichier Fonction
+1. Fichier Fonction : <br>
 `const add = (a, b) => a + b
 `
-2. Fichier Test
+2. Fichier Test : <br>
 ```js
 const chai = require('chai')
 const expect = chai.expect
@@ -21,7 +21,7 @@ describe('Calculator', () => {
   })
 ```
 <br>
-Utilitaire des tests d'acceptation : **Cucumber**<br>
+Utilitaire des tests d'acceptation : **Cucumber** <br>
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
 Calculateur de score ABC : <br>
