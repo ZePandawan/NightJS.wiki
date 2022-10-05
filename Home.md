@@ -1,5 +1,5 @@
 # Partie JavaScript
-Utilitaire de tests unitaires : **MochaJS** <br>
+Utilitaire de tests unitaires : **MochaJS/Jest Framework** <br>
 Utilitaire des tests d'acceptation : **Cucumber** <br>
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
