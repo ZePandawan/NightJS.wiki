@@ -1,7 +1,5 @@
 # Partie JavaScript
-Utilitaire de tests unitaires : **MochaJS** <br> \n test
-
-
+Utilitaire de tests unitaires : **MochaJS** <br>
 Utilitaire des tests d'acceptation : **Cucumber**
 
 # Partie PHP
