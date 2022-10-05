@@ -7,7 +7,8 @@
 `const add = (a, b) => a + b
 `
 #### Fichier Test
-```const chai = require('chai')
+```js
+const chai = require('chai')
 const expect = chai.expect
 const calculator = require('../src/calculator')
 describe('Calculator', () => {
