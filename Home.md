@@ -1,5 +1,3 @@
-![](https://img.nrj.fr/7vB_QQBDTnAuV3Xx9CoS0qQU5uc=/medias/2020/10/prio-wejdene-fifou_5f91909b1bb9f.jpg)
-![Photo_Vous_Savez_Qui](https://img.nrj.fr/7vB_QQBDTnAuV3Xx9CoS0qQU5uc=/medias/2020/10/prio-wejdene-fifou_5f91909b1bb9f.jpg)
 # Partie JavaScript
 ## Utilitaire de tests unitaires : **MochaJS/Jest Framework** 
 ### Installation
