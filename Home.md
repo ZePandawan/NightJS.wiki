@@ -21,7 +21,7 @@ describe('Calculator', () => {
   })
 ```
 <br>
-Utilitaire des tests d'acceptation : **Cucumber** <br>
+Utilitaire des tests d'acceptation : **Cucumber**<br>
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
 Calculateur de score ABC : <br>
