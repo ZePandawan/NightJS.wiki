@@ -1,4 +1,4 @@
-# Partie JavaScript
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nrj.fr%2Fartistes%2Fwejdene%2Fbiographie&psig=AOvVaw32aQQnXls0yTHbvJcle05v&ust=1665071637024000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCKi3j665yfoCFQAAAAAdAAAAABAD)# Partie JavaScript
 ## Utilitaire de tests unitaires : **MochaJS/Jest Framework** 
 ### Installation
 [Site Officiel MochaJS](https://mochajs.org) <br>
