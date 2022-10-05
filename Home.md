@@ -4,3 +4,4 @@
 [3. Partie PHP](https://github.com/ZePandawan/NightJS/wiki/PHP) <br>
 
 # 1. Description du projet : 
+## 1.1. But du projet : 
