@@ -4,10 +4,10 @@
 [Site Officiel MochaJS](https://mochajs.org) <br>
 `npm install --global mocha`<br>
 ### Utilisation
-#### Fichier Fonction
+1. Fichier Fonction
 `const add = (a, b) => a + b
 `
-#### Fichier Test
+2. Fichier Test
 ```js
 const chai = require('chai')
 const expect = chai.expect
