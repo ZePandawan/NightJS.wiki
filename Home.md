@@ -1,7 +1,7 @@
 # Partie JavaScript
 ## Utilitaire de tests unitaires : **MochaJS/Jest Framework** 
 ### Installation
-#### npm install --global mocha
+`npm install --global mocha`<br>
 Utilitaire des tests d'acceptation : **Cucumber** <br>
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
