@@ -7,7 +7,7 @@
 `const add = (a, b) => a + b
 `
 #### Fichier Test
-`const chai = require('chai')
+```const chai = require('chai')
 const expect = chai.expect
 const calculator = require('../src/calculator')
 describe('Calculator', () => {
@@ -16,7 +16,7 @@ describe('Calculator', () => {
         expect(calculator.add(2, 2)).to.equal(4)
         expect(calculator.add(50, 39)).to.equal(89)
       })
-  })`<br>
+  })```<br>
 Utilitaire des tests d'acceptation : **Cucumber** <br>
 Utilitaire doublures et simulacres lors des tests unitaires : <br>
 Calculateur de couverture de code : <br>
