@@ -13,7 +13,7 @@ Les tests unitaires vont nous permettre de vérifier que la relation d'entrée/s
 Contrairement aux tests unitaires, les tests d'acceptation vont nous permettre de vérifier que le projet (ou partie du projet) que nous réalisons est conforme à la demande. Cela va nous permettre de vérifier qu'il correspond aux spécifications attendues.
 ## Utilitaire doublures et simulacres lors des tests unitaires :**MochaJS/Jest Framework**  <br>
 ### Utilisation
-L'objectif des doublures et simulacres vont d'être de simuler des comportements de notre projet afin de vérifier et contrôler la bonne exécution du programme. Leur but vont être de pouvoir tester notre code même lorsque nous avons des objets inaccessibles.
+L'objectif des doublures et simulacres vont d'être de simuler des comportements de notre projet afin de vérifier et contrôler la bonne exécution du programme. Leur but vont être de pouvoir tester notre code même lorsque nous avons des objets inaccessibles. <br>
 Calculateur de couverture de code : <br>
 Calculateur de score ABC : <br>
 Calculateur de complexité cyclomatique : <br>
