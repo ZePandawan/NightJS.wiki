@@ -17,4 +17,9 @@ L'objectif des doublures et simulacres vont d'être de simuler des comportements
 Calculateur de couverture de code : <br>
 Calculateur de score ABC : <br>
 Calculateur de complexité cyclomatique : <br>
-Extracteur de diagrammes de classes ou équivalent : <br>
+Extracteur de diagrammes de classes ou équivalent : **Wavi** ou **GoJS** <br>
+### Installation
+npm install wavi -g
+npm i gojs
+### Utilisation
+Le diagramme de classe permet de réprésenter facilement et rapidement les différentes interfaces et classes de notre système et voir les différentes relations qu'il existe entre celles-ci. <br>
