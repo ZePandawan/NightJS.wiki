@@ -14,9 +14,11 @@ Contrairement aux tests unitaires, les tests d'acceptation vont nous permettre d
 ## Utilitaire doublures et simulacres lors des tests unitaires :**MochaJS/Jest Framework**  <br>
 ### Utilisation
 L'objectif des doublures et simulacres vont d'être de simuler des comportements de notre projet afin de vérifier et contrôler la bonne exécution du programme. Leur but vont être de pouvoir tester notre code même lorsque nous avons des objets inaccessibles. <br>
-Calculateur de couverture de code : <br>
-Calculateur de score ABC : <br>
-Calculateur de complexité cyclomatique : <br>
+## Calculateur de couverture de code : **JSHint** <br>
+## Calculateur de score ABC : **JSHint**<br>
+## Calculateur de complexité cyclomatique : **JSHint**<br>
+### Utilisation
+JSHint va nous permettre de vérifier la qualité de l'ensemble des tests effecutés ainsi que mieux comprendre chaque partie testée. <br>
 ## Extracteur de diagrammes de classes ou équivalent : **Wavi** ou **GoJS** <br>
 ### Installation
 npm install wavi -g
