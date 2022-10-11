@@ -20,6 +20,6 @@ Calculateur de complexité cyclomatique : <br>
 Extracteur de diagrammes de classes ou équivalent : **Wavi** ou **GoJS** <br>
 ### Installation
 npm install wavi -g
-npm i gojs
+npm i gojs <br>
 ### Utilisation
 Le diagramme de classe permet de réprésenter facilement et rapidement les différentes interfaces et classes de notre système et voir les différentes relations qu'il existe entre celles-ci. <br>
