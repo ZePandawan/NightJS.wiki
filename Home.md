@@ -22,7 +22,7 @@ La dernière étape sera d'ouvrir un `Powershell` si vous êtes sur Windows ou u
 
 
 ***
-#Table of contents :
+# Table of contents :
  
 [1. Project Description](https://github.com/ZePandawan/NightJS/wiki#1-description-du-projet-) <br>
 [2. JavaScript Part](https://github.com/ZePandawan/NightJS/wiki/JavaScript) <br>
