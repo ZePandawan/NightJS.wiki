@@ -5,7 +5,7 @@
 `npm install --global mocha`<br>
 ### Utilisation
 Les tests unitaires vérifient le bon respect de la relation d'entrée/sortie implémentée par notre spécification. De plus, ils statuent l'échec ou la réussite d'une vérification effectuée.
-## Utilitaire des tests d'acceptation : **Cucumber**
+## Utilitaire des tests d'acceptations : **Cucumber**
 ### Installation
 [Site Officiel Cucumber](https://cucumber.io/docs/) <br>
 `npm install --save-dev @cucumber/cucumber`
