@@ -1,10 +1,10 @@
 # Partie PHP
-## Utilitaire de tests unitaires : **PHPUnit** 
+## Utilitaire des tests unitaires : **PHPUnit** 
 ### Installation
 
 ### Utilisation
 
-## Utilitaire des tests d'acceptation : **PHP**
+## Utilitaire des tests d'acceptations : **PHP**
 ### Installation
 
 ### Utilisation
