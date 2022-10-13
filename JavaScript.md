@@ -20,7 +20,7 @@ Les doublures et simulacres simulent des comportements du projet afin de vérifi
 ### Installation
 `npm install -g jshint` <br>
 ### Utilisation
-JSHint vérifie la qualité de l'ensemble des tests effecutés et facilite la compréhension des parties testées. <br>
+JSHint vérifie la qualité de l'ensemble des tests effectués et facilite la compréhension des parties testées. <br>
 ## Extracteur de diagrammes de classes ou équivalent : **Wavi** ou **GoJS**
 ### Installation
 `npm install wavi -g` <br>
