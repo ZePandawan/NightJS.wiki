@@ -9,7 +9,7 @@
 
 ### Utilisation
 
-## Utilitaire doublures et simulacres lors des tests unitaires :**PHPUnit**
+## Utilitaire doublures et simulacres lors des tests unitaires : **PHPUnit**
 ### Utilisation
 
 ## Calculateur de couverture de code : **PHPUnit**
