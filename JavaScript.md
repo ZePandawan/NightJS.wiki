@@ -11,7 +11,7 @@ Les tests unitaires vérifient le bon respect de la relation d'entrée/sortie im
 `npm install --save-dev @cucumber/cucumber`
 ### Utilisation
 Les tests d'acceptations vérifient la conformité entre la réalisation du projet (ou partie du projet) et la demande du client.
-## Utilitaire doublures et simulacres lors des tests unitaires :**MochaJS/Jest Framework**
+## Utilitaire doublures et simulacres lors des tests unitaires : **MochaJS/Jest Framework**
 ### Utilisation
 Les doublures et simulacres simulent des comportements du projet afin de vérifier et contrôler la bonne exécution du programme. Ces derniers testent notre code même lorsque nous avons des objets inaccessibles. <br>
 ## Calculateur de couverture de code : **JSHint**
