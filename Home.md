@@ -17,4 +17,29 @@ Pour héberger ce bot sur votre ordinateur il va vous falloir certaines informat
 }
 ```
 Une fois ce fichier crée et remplis, vous devrez installer `NodeJS` qui permettra d'exécuter le bot sur votre machine. Pour se faire, rendez-vous sur le [site officiel de NodeJS](https://nodejs.org/en/download/) puis télécharger et installer la version qui correspond à votre machine.<br>
-La dernière étape sera d'ouvrir un `Powershell` si vous êtes sur Windows ou un `Terminal` sur Linux, de vous déplacer à la racine du répertoire (dossier `NightJS` puis effectuer un `npm init` puis un `npm install discord.js` (cette étape est facultative car avec le code source présent ici l'API de Discord devrait déjà être installée. Il ne vous restera plus qu'à effectuer la commande `node Code/` depuis la racine du projet pour pouvoir lancer votre Bot !
+La dernière étape sera d'ouvrir un `Powershell` si vous êtes sur Windows ou un `Terminal` sur Linux, de vous déplacer à la racine du répertoire (dossier `NightJS` puis effectuer un `npm init` puis un `npm install discord.js` (cette étape est facultative car avec le code source présent ici l'API de Discord devrait déjà être installée). Il ne vous restera plus qu'à effectuer la commande `node Code/` depuis la racine du projet pour pouvoir lancer votre Bot !
+
+
+
+***
+
+#Table of contents : 
+[1. Project Description](https://github.com/ZePandawan/NightJS/wiki#1-description-du-projet-) <br>
+[2. JavaScript Part](https://github.com/ZePandawan/NightJS/wiki/JavaScript) <br>
+[3. PHP Part](https://github.com/ZePandawan/NightJS/wiki/PHP) <br>
+
+# 1. Project Description: 
+## 1.1. Project goal: 
+The NightJS project corresponds to a Discord bot that will have several commands available. It will be developed in JavaScript with NodeJS and in particular the Discord api which is essential here. The particularity of this bot will be its connection with a website which will be hosted in HTML, PHP, JavaScript also. From this website, we will be able to make modifications on the administration of the bot according to the servers on which it is but also to make global changes.
+
+## 1.2 Requirements NightJS Bot : 
+To host this bot on your computer you will need some information and applications. First of all, to own your own Discord Bot you will have to create an application (name given by Discord) on the website https://discord.com/developers to get a "token" to connect to the bot. You will also have to get your application id. The last thing to get is the ID of the server you want to use as a test server. Then, after having downloaded the source code of the bot you will have to create a `config.json` document in the `Config` folder. This file should contain these lines of code: 
+```json
+{
+    "clientId":"YOUR_APPLICATION_ID",
+    "guildId":"YOUR_GUILD_ID",
+    "token":"YOUR_TOKEN"
+}
+```
+Once this file is created and filled, you will have to install `NodeJS` which will allow to run the bot on your machine. To do this, go to the [official NodeJS website](https://nodejs.org/en/download/) then download and install the version that corresponds to your machine.
+The last step will be to open a `Powershell` if you are on Windows or a `Terminal` on Linux, to move to the root of the directory (NightJS folder) and then perform a `npm init` and then a `npm install discord.js` (this step is optional because with the source code present here the Discord API should already be installed). All you have to do now is run the `node Code/` command from the root of the project to launch your Bot!
