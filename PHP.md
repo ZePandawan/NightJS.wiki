@@ -2,6 +2,7 @@
 ## Utilitaire des tests unitaires : **PHPUnit** 
 ### Installation
 [Site Officiel PHPUnit](https://phpunit.readthedocs.io/fr/latest/installation.html) <br><br>
+
 1 - Télécharger l'archive PHP (PHAR)  <br>
 2 - Créer un répertoire pour les binaires PHP; ex. : C:\bin <br>
 3 - Ajouter ;C:bin à votre variable d’environnement PATH <br>
@@ -15,11 +16,19 @@
 
 ### Utilisation
 Les tests unitaires vérifient le bon respect de la relation d'entrée/sortie implémentée par notre spécification. De plus, ils statuent l'échec ou la réussite d'une vérification effectuée.
+
 ## Utilitaire des tests d'acceptations : **PHP**
 ### Installation
+[Site Guide d'installation PHP](https://www.sitepoint.com/how-to-install-php-on-windows/) <br><br>
+
+1 - Télécharger les fichiers PHP [ici](https://www.php.net/downloads.php) <br>
+2 - Extraire les fichiers dans un fichier "php" situé sur la racine de votre C:\ <br>
+3 - Configurer le fichier php.ini <br>
+4 - Ajouter C:\php à votre variable d’environnement PATH <br>
+5 - Configurer PHP comme étant une module Apache <br><br>
 
 ### Utilisation
-
+Les tests d'acceptations vérifient la conformité entre la réalisation du projet (ou partie du projet) et la demande du client.
 ## Utilitaire doublures et simulacres lors des tests unitaires : **PHPUnit**
 ### Utilisation
 
