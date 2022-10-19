@@ -10,7 +10,7 @@
     `C:\Users\username>  cd C:\bin` <br>
     `C:\bin>  echo @php "%~dp0phpunit.phar" %* > phpunit.cmd`<br>
     `C:\bin>  exit` <br>
-7 - Ouvrez une nouvelle ligne de commande et confirmez que vous pouvez exécuter PHPUnit à partir de n’importe quel chemin: <br>
+6 - Ouvrez une nouvelle ligne de commande et confirmez que vous pouvez exécuter PHPUnit à partir de n’importe quel chemin: <br>
     `C:\Users\username>  phpunit --version`<br>
 
 ### Utilisation
