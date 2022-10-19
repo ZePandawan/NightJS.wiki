@@ -42,7 +42,11 @@ Les doublures et simulacres simulent des comportements du projet afin de vérifi
 
 ## Calculateur de complexité cyclomatique : **PHPMetrics**
 ### Installation
-[Site officiel de PHPMetrics](https://phpmetrics.org/about.html)<br>
+[Site d'aide à l'installation](https://phpmetrics.github.io/website/getting-started/)<br><br>
+
+Prérequis : Posséder [Composer](https://getcomposer.org/) <br>
+1 - `composer global require 'phpmetrics/phpmetrics''`
+
 ### Utilisation
 
 ## Extracteur de diagrammes de classes ou équivalent : ****
