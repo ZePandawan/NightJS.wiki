@@ -50,6 +50,5 @@ Prérequis : Posséder [Composer](https://getcomposer.org/) <br>
 ### Utilisation
 
 ## Extracteur de diagrammes de classes ou équivalent : ****
-### Installation
-
 ### Utilisation
+Il n'existe pas de diagramme de classes en PHP. Un diagramme des cas d'utilisation et un scénario des différentes interactions du site web seront créés. 
