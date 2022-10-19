@@ -48,6 +48,8 @@ Prérequis : Posséder [Composer](https://getcomposer.org/) <br>
 1 - `composer global require 'phpmetrics/phpmetrics''`
 
 ### Utilisation
+PHPMetrics effectue une analyse statique du code et récupère des informations telles que : maintenabilité; complexité; cohésion. <br>
+Le logiciel se focalise sur des critères de qualité d'un code source : indice de maintenabilité, effort de compréhension ou encore difficulté de lecture du code… Il fournit un très grand nombre d'indicateurs.
 
 ## Extracteur de diagrammes de classes ou équivalent : ****
 ### Utilisation
