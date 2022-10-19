@@ -1,7 +1,7 @@
 # Partie PHP
 ## Utilitaire des tests unitaires : **PHPUnit** 
 ### Installation
-[Site Officiel PHPUnit](https://phpunit.readthedocs.io/fr/latest/installation.html) <br>
+[Site Officiel PHPUnit](https://phpunit.readthedocs.io/fr/latest/installation.html) <br><br>
 1 - Télécharger l'archive PHP (PHAR)  <br>
 2 - Créer un répertoire pour les binaires PHP; ex. : C:\bin <br>
 3 - Ajouter ;C:bin à votre variable d’environnement PATH <br>
@@ -11,7 +11,7 @@
     `C:\Users\username>  cd C:\bin` <br>
     `C:\bin>  echo @php "%~dp0phpunit.phar" %* > phpunit.cmd`<br>
     `C:\bin>  exit` <br>
-7 - Ouvrez une nouvelle ligne de commande et confirmez que vous pouvez exécuter PHPUnit à partir de n’importe quel chemin:
+7 - Ouvrez une nouvelle ligne de commande et confirmez que vous pouvez exécuter PHPUnit à partir de n’importe quel chemin: <br>
     `C:\Users\username>  phpunit --version`<br>
 
 ### Utilisation
