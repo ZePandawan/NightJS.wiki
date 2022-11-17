@@ -1,4 +1,8 @@
 # Partie PHP
+
+## Prérequis ##
+Dans le dossier "rendu1_Php" n'oubliez pas de dézipper le fichier "Api-Discord.rar" <br><br>
+
 ## Utilitaire des tests unitaires : **PHPUnit** 
 ### Installation
 [Site Officiel PHPUnit](https://phpunit.readthedocs.io/fr/latest/installation.html) <br><br>
