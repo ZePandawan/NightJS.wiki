@@ -5,12 +5,18 @@ Si vous décidez d'héberger votre propre version web, n'oublier pas de dézippe
 
 ## Accès à la page web
 Afin d'accéder à l'interface utilisateur, vous devrer rentrer cette adresse dans votre navigateur : <br>
-"http://bot.nightjs.ovh/" <br><br>
+http://bot.nightjs.ovh/ <br><br>
 
 Voici la page d'accueil du site ! Pour le moment les pages web ne sont pas reliées entre elles, nous allons effectuer cette opération lors du prochain sprint ! <br>
 Voici comment accéder au contenu des autres pages : <br>
-### Page "Commandes"
-"http://bot.nightjs.ovh/commandes.php"
+### Page "Commands"
+http://bot.nightjs.ovh/commands.php <br>
+
+### Page "Info Commands"
+http://bot.nightjs.ovh/info_commands.php <br>
+
+### Page "Dashboard"
+http://bot.nightjs.ovh/dashboard.php <br>
 
 
 ## Utilitaire des tests unitaires : **PHPUnit** 
