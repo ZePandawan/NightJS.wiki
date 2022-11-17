@@ -1,9 +1,9 @@
 # Partie PHP
 
-## Prérequis ##
+## Prérequis
 Si vous décidez d'héberger votre propre version web, n'oublier pas de dézipper le fichier "Api-Discord.rar" dans le dossier "rendu1_Php" <br><br>
 
-##Accès à la page web##
+## Accès à la page web
 Afin d'accéder à l'interface utilisateur, vous devrer rentrer cette adresse dans votre navigateur : <br>
 "http://bot.nightjs.ovh/" <br><br>
 
