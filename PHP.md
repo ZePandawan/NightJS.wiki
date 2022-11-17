@@ -5,7 +5,11 @@ Si vous décidez d'héberger votre propre version web, n'oublier pas de dézippe
 
 ##Accès à la page web##
 Afin d'accéder à l'interface utilisateur, vous devrer rentrer cette adresse dans votre navigateur : <br>
-"http://bot.nightjs.ovh/"
+"http://bot.nightjs.ovh/" <br><br>
+
+Voici la page d'accueil du site ! Pour le moment les pages web ne sont pas reliées entre elles, nous allons effectuer cette opération lors du prochain sprint ! <br>
+Voici comment accéder au contenu des autres pages : <br>
+
 
 ## Utilitaire des tests unitaires : **PHPUnit** 
 ### Installation
