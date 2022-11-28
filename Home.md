@@ -7,7 +7,13 @@
 ## 1.1. But du projet : 
 Le projet NightJS correspond à un bot Discord qui aura plusieurs commandes disponibles. Il sera développé en JavaScript avec NodeJS et notamment l'api Discord qui est indispensable ici. La particularité de ce bot sera sa connexion avec un site web qui lui sera hébergé en HTML, PHP, JavaScript également. Depuis ce site web, nous allons pouvoir faire des modifications sur l'administration du bot selon les serveurs sur lesquels il est mais également faire des changements globaux.
 
-## 1.2. Exigences NightJS Bot : 
+## 1.2. Différents cas d'utilisation : 
+
+Premier cas : Si vous souhaitez simplement inviter le bot sur votre serveur Discord il vous suffira de cliquer sur ce lien et de suivre les étapes données par Discord : https://discord.com/api/oauth2/authorize?client_id=1017543400020516906&permissions=8&scope=bot
+
+Deuxième cas : Vous souhaitez créer votre propre bot ? Il faudra alors suivre tout ce qui est expliqué dans le 1.3.
+
+## 1.3. Exigences NightJS Bot : 
 Pour héberger ce bot sur votre ordinateur il va vous falloir certaines informations et applications. Premièrement, pour posséder son propre Bot Discord vous allez devoir créer une application (nom donné par Discord) sur le site https://discord.com/developers afin de récupérer un "token" de connexion au bot. Il vous faudra également récuperer votre "application id". La dernière chose à récupérer sera l'ID du serveur que vous voudrez utiliser comme serveur de test. Ensuite, après avoir téléchargé le code source du bot il va falloir créer un document `config.json` dans le dossier `Config`. Ce fichier devra contenir ces lignes de code : 
 ```json
 {
